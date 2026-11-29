@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background-color: #f8f1e7;
+  color: #2d1f1a;
+}
+
+h1,
+h2,
+h3 {
+  color: #4e342e;
+}
+
+.catalogo h2::first-letter {
+  font-size: 40px;
+}
+
+header {
+  padding: 20px;
+  text-align: center;
+  background-color: #4e342e;
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+  color: white;
+}
+
+nav ul {
+  padding: 0;
+  list-style: none;
+}
+
+nav ul > li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 20px;
+}
+
+footer {
+  padding: 15px;
+  text-align: center;
+  background-color: #2d1f1a;
+  color: white;
+}
+
+.catalogo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.catalogo > h2 {
+  width: 100%;
+  text-align: center;
+}
+
+.tarjeta {
+  width: 250px;
+  padding: 20px;
+  text-align: center;
+  background-color: white;
+  border: 1px solid #8d5524;
+  border-radius: 10px;
+}
+
+.tarjeta h3::after {
+  content: "";
+  display: block;
+  width: 50px;
+  margin: 8px auto 0;
+  border-bottom: 3px solid #8d5524;
+}
+
+.precio {
+  font-size: 22px;
+  font-weight: bold;
+  color: #8d5524;
+}
+
+.tarjeta p:last-child {
+  margin-bottom: 0;
+}

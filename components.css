@@ -28,3 +28,30 @@
 #tarifas tbody tr:nth-child(even) {
   background-color: #fdf9f4;
 }
+
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background-color: #8d5524;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+  box-shadow: 0 2px 5px rgba(141, 85, 36, 0.25);
+}
+
+#tarifas tbody tr:last-child .badge {
+  background-color: #2e7d32;
+  box-shadow: 0 2px 6px rgba(46, 125, 50, 0.3);
+}
+
+.etiqueta {
+  display: inline-block;
+  padding: 6px 16px;
+  background-color: #ffffff;
+  border: 1px solid #8d5524;
+  border-radius: 20px;
+  font-size: 13px;
+  letter-spacing: 1px;
+}

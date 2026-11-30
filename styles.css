@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background-color: #f8f1e7;
+  color: #2d1f1a;
+}
+
+h2,
+h3 {
+  color: #4e342e;
+}
+
+.seccion > h2::first-letter {
+  font-size: 36px;
+}
+
+.cabecera {
+  padding: 15px 20px;
+  background-color: #4e342e;
+  color: white;
+}
+
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  margin: 0;
+  font-size: 26px;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.menu > a {
+  color: white;
+  text-decoration: none;
+}
+
+.menu > a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #ead7c0;
+}
+
+.hero-contenido h2 {
+  font-size: 30px;
+}
+
+.etiqueta {
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #8d5524;
+}
+
+.seccion {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.introduccion {
+  font-style: italic;
+}
+
+.pie {
+  padding: 15px;
+  text-align: center;
+  background-color: #2d1f1a;
+  color: white;
+}
+
+.servicios {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  width: 280px;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #8d5524;
+  border-radius: 10px;
+}
+
+.tarjeta h3::after {
+  content: "";
+  display: block;
+  width: 50px;
+  margin: 8px auto 0;
+  border-bottom: 3px solid #8d5524;
+}
+
+.precio {
+  margin-top: auto;
+  font-size: 22px;
+  font-weight: bold;
+  color: #8d5524;
+}
+
+table {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #8d5524;
+}
+
+th {
+  background-color: #4e342e;
+  color: white;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 10px;
+  background-color: #8d5524;
+  color: white;
+  font-size: 14px;
+}

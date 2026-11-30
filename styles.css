@@ -10,74 +10,93 @@ body {
   color: #2d1f1a;
 }
 
-h1,
 h2,
 h3 {
   color: #4e342e;
 }
 
-.catalogo h2::first-letter {
-  font-size: 40px;
+.seccion > h2::first-letter {
+  font-size: 36px;
 }
 
-header {
-  padding: 20px;
-  text-align: center;
+.cabecera {
+  padding: 15px 20px;
   background-color: #4e342e;
   color: white;
 }
 
-header h1 {
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
   margin: 0;
-  color: white;
+  font-size: 26px;
 }
 
-nav ul {
-  padding: 0;
-  list-style: none;
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
 }
 
-nav ul > li {
-  display: inline-block;
-  margin: 0 10px;
-}
-
-nav a {
+.menu > a {
   color: white;
   text-decoration: none;
 }
 
-nav a:hover {
+.menu > a:hover {
   text-decoration: underline;
 }
 
-main {
-  padding: 20px;
+.hero {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #ead7c0;
 }
 
-footer {
+.hero-contenido h2 {
+  font-size: 30px;
+}
+
+.etiqueta {
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #8d5524;
+}
+
+.seccion {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.introduccion {
+  font-style: italic;
+}
+
+.pie {
   padding: 15px;
   text-align: center;
   background-color: #2d1f1a;
   color: white;
 }
 
-.catalogo {
+.servicios {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 20px;
 }
 
-.catalogo > h2 {
-  width: 100%;
-  text-align: center;
-}
-
 .tarjeta {
-  width: 250px;
+  display: flex;
+  flex-direction: column;
+  width: 280px;
   padding: 20px;
-  text-align: center;
   background-color: white;
   border: 1px solid #8d5524;
   border-radius: 10px;
@@ -92,11 +111,8 @@ footer {
 }
 
 .precio {
+  margin-top: auto;
   font-size: 22px;
   font-weight: bold;
   color: #8d5524;
-}
-
-.tarjeta p:last-child {
-  margin-bottom: 0;
 }

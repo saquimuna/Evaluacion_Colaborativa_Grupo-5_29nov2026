@@ -15,13 +15,12 @@ function bienvenida() {
 		}
 	} while (!esValido);
 }
-
+// Implementacion de validacion de nombre
 function validarNombre(nombre) {
 	if (nombre === null || nombre.trim() === "") {
 		alert("Nombre inválido");
 		return false;
 	}
-
 	return true;
 }
 

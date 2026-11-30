@@ -1,7 +1,8 @@
-# Aromá Andino café
+# Aroma Andino Café
 
-Simulador de carrito y lógica de carrito.
+Página web de una cafetería con catálogo y simulador de cotización.
 
-# Integrante
-
-Danny Tiupul - Integrante 4: js - GitHub: DTiupul
+## Integrantes del Equipo
+- Sofía Quimuña | Estructura HTML y Catálogo | saquimuna
+- Melany Iza | Estilos Responsivos y Componentes CSS | mgiza-ann
+- Danny Tiupul | Lógica y Programación JS | DTiupul

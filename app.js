@@ -24,12 +24,14 @@ function validarNombre(nombre) {
 	return true;
 }
 
+// funcion catalogo
 function catalogo(nombre) {
 	const productos = [
 		{ id: 1, nombre: "Café Espresso Americano", precio: 3.50 },
 		{ id: 2, nombre: "Capuccino Vainilla Andina", precio: 4.25 },
 		{ id: 3, nombre: "Bolsa Café Molido Premium (500g)", precio: 12.00 },
 	];
+	
 	const carrito = [];
 
 	let continuar = true;

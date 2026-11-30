@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafetería</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="components.css">
+</head>
+
+<body>
+
+  <header class="cabecera">
+    <div class="barra">
+      <h1 class="logo">Cafetería</h1>
+      <nav class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#tarifas">Promociones</a>
+        <a href="#cotizacion">Cotización</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-contenido">
+        <p class="etiqueta">Café de origen 100% artesanal</p>
+        <h2>El auténtico sabor de nuestra tierra en cada taza</h2>
+        <p>Consulta nuestro menú de bebidas preparadas y paquetes de café tostado antes de realizar tu cotización.</p>
+      </div>
+    </section>
+
+    <section id="catalogo" class="seccion">
+      <h2>Catálogo de Productos</h2>
+      <p class="introduccion">Memoriza el número de opción del producto que deseas cotizar en el simulador.</p>
+
+      <div class="servicios">
+        <article class="tarjeta">
+          <h3>1. Café Espresso Americano</h3>
+          <p>Grano seleccionado de tueste medio, aroma intenso y notas acarameladas (12 oz).</p>
+          <span class="precio">$3.50</span>
+        </article>
+
+        <article class="tarjeta">
+          <h3>2. Capuccino Vainilla Andina</h3>
+          <p>Doble carga de espresso con leche vaporizada cremosa y esencia natural de vainilla.</p>
+          <span class="precio">$4.25</span>
+        </article>
+
+        <article class="tarjeta">
+          <h3>3. Bolsa Café Molido Premium (500g)</h3>
+          <p>Café de altura cosechado a mano, ideal para preparación en cafetera o prensa francesa.</p>
+          <span class="precio">$12.00</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="tarifas" class="seccion">
+      <h2>Tabla de Descuentos por Volumen</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Cantidad de Productos</th>
+            <th>Beneficio Aplicado</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1 a 2 unidades</td>
+            <td>Precio base de catálogo</td>
+            <td><span class="badge">Tarifa Normal</span></td>
+          </tr>
+          <tr>
+            <td>3 o más unidades</td>
+            <td>15% de descuento directo</td>
+            <td><span class="badge">Descuento Mayorista</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="cotizacion" class="seccion">
+      <h2>Simulador de Cotización</h2>
+      <p>Recarga la página para iniciar una nueva cotización interactiva desde los cuadros de diálogo.</p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Cafetería</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
